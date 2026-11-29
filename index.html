@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="表示価格・値引き・送料・ポイント還元を入力して、スマホやガジェットの実質価格をかんたん計算できます。">
+  <title>スマホ・ガジェット実質価格計算｜ねこかんラボ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://nekokan179-beep.github.io/nekokan-lab/" aria-label="ねこかんラボ トップへ戻る">
+        <span class="brand-mark" aria-hidden="true">n</span>
+        <span class="brand-name">ねこかん<span>ラボ</span></span>
+      </a>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="https://nekokan179-beep.github.io/nekokan-lab/">ねこかんラボへ戻る</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section-wrap tools-section tools-page-section" id="price-calculator" aria-labelledby="price-title">
+      <p class="page-back"><a href="https://nekokan179-beep.github.io/nekokan-lab/">← ねこかんラボへ戻る</a></p>
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">FREE MINI TOOL / 02</p>
+          <h1 id="price-title">スマホ・ガジェット<br class="mobile-break"><span class="title-accent">実質価格計算</span></h1>
+        </div>
+        <p class="section-intro">値引き・クーポン・送料・ポイント還元を入れて、実質負担額の目安を計算します。入力した数字はこの端末内で計算し、外部へ送信しません。</p>
+      </div>
+
+      <div class="tool-card" aria-labelledby="calculator-heading">
+        <div class="tool-card-top">
+          <span class="tool-number tool-number-warm">02</span>
+          <span class="tool-label">買うコストを比べる</span>
+        </div>
+        <h2 id="calculator-heading">条件を入力</h2>
+        <p class="tool-description">各項目を入力すると、実質価格が自動で更新されます。</p>
+        <div class="form-grid">
+          <label class="form-field field-wide" for="list-price">
+            <span>表示価格</span>
+            <span class="input-wrap"><input id="list-price" type="number" inputmode="numeric" min="0" step="1" value="128000"><span>円</span></span>
+          </label>
+          <label class="form-field" for="discount">
+            <span>値引き・クーポン</span>
+            <span class="input-wrap"><input id="discount" type="number" inputmode="numeric" min="0" step="1" value="8000"><span>円</span></span>
+          </label>
+          <label class="form-field" for="fees">
+            <span>送料・手数料</span>
+            <span class="input-wrap"><input id="fees" type="number" inputmode="numeric" min="0" step="1" value="0"><span>円</span></span>
+          </label>
+          <label class="form-field" for="points-rate">
+            <span>ポイント還元率</span>
+            <span class="input-wrap"><input id="points-rate" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="10"><span>%</span></span>
+          </label>
+          <label class="form-field" for="points-value">
+            <span>ポイントの価値</span>
+            <span class="input-wrap"><input id="points-value" type="number" inputmode="decimal" min="0" max="100" step="1" value="100"><span>%</span></span>
+          </label>
+        </div>
+        <p class="field-error" id="price-error" aria-live="polite"></p>
+        <div class="result-panel result-panel-warm" aria-live="polite">
+          <div class="result-heading"><span>実質価格の目安</span><span class="result-badge">ポイントを考慮</span></div>
+          <div class="result-main"><span class="result-value" id="effective-price">—</span><span class="result-unit">円</span></div>
+          <div class="result-details">
+            <div><span>実際の支払額</span><strong><span id="payable-price">—</span> 円</strong></div>
+            <div><span>ポイント相当額</span><strong><span id="points-worth">—</span> 円</strong></div>
+          </div>
+        </div>
+        <p class="tool-footnote">ポイントは値引き後の金額を基準に計算します。付与条件・対象額・使いやすさは販売店ごとに異なります。表示結果は目安としてご利用ください。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="brand footer-brand" href="https://nekokan179-beep.github.io/nekokan-lab/"><span class="brand-mark" aria-hidden="true">n</span><span class="brand-name">ねこかん<span>ラボ</span></span></a>
+      <p>掲載内容は参考情報です。価格・ポイント条件は変更されることがあります。</p>
+      <span class="copyright">© <span id="current-year">2026</span> ねこかんラボ</span>
+    </div>
+  </footer>
+</body>
+</html>
